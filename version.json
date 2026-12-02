@@ -1,8 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "1.4.0",
-  "notes": "Добавлена автоматическая проверка обновлений и быстрый переход в Whisper VPN бот.",
+  "versionCode": 10,
+  "versionName": "1.4.1",
+  "notes": "Добавлена поддержка режима техработ и улучшения стабильности.",
   "apkUrl": "",
   "botUrl": "https://t.me/MyWhisperVpn_bot?start=update_android",
-  "force": false
+  "force": false,
+  "maintenance": false,
+  "maintenanceMessage": "Ведутся технические работы в приложении Delay. Пожалуйста, попробуйте позже."
 }

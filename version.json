@@ -2,7 +2,7 @@
   "versionCode": 10,
   "versionName": "1.4.1",
   "notes": "Добавлена поддержка режима техработ и улучшения стабильности.",
-  "apkUrl": "",
+  "apkUrl": "https://github.com/stvizzstvizz-dotcom/delay-vpn-updates/releases/download/v1.4.1/Delay.apk",
   "botUrl": "https://t.me/MyWhisperVpn_bot?start=update_android",
   "force": false,
   "maintenance": false,

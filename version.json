@@ -1,0 +1,8 @@
+{
+  "versionCode": 9,
+  "versionName": "1.4.0",
+  "notes": "Добавлена автоматическая проверка обновлений и быстрый переход в Whisper VPN бот.",
+  "apkUrl": "",
+  "botUrl": "https://t.me/MyWhisperVpn_bot?start=update_android",
+  "force": false
+}
